@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="IOrderImplementation/IOrderImplementation.csproj" />
+  <Project Path="IOrderImplementationTests/IOrderImplementationTests.csproj" />
+</Solution>
